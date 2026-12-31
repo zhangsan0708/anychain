@@ -1,6 +1,6 @@
 ## Anychain
 
-[![Rust CI](https://github.com/uduncloud/anychain/actions/workflows/rust.yml/badge.svg)](https://github.com/uduncloud/anychain/actions/workflows/rust.yml)
+[![Rust CI](https://github.com/0xcregis/anychain/actions/workflows/rust.yml/badge.svg)](https://github.com/0xcregis/anychain/actions/workflows/rust.yml)
 
 ### What is Anychain?
 
